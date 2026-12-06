@@ -1,0 +1,32 @@
+name: Build
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Restore
+        run: dotnet restore WallbackEngine.sln
+
+      - name: Build
+        run: dotnet build WallbackEngine.sln -c Release --no-restore
+
+      - name: Test
+        run: dotnet run --project tools/tests/Wallback.Tests.csproj -c Release --no-build

@@ -7,10 +7,11 @@ graphite-and-brass sketchbook: no chrome, no bright panels, no noise.
 
 ![Wallback Engine](assets/wallback-256.png)
 
-## Screenshots 
-![Preview](./screenshot1.png)
-![Preview](./screenshot2.png)
+## Screenshots
 
+![The Wallback Engine window](screenshot1.png)
+
+![A video wallpaper behind the desktop icons](screenshot2.png)
 
 ## What it does
 
@@ -180,8 +181,9 @@ wallpaper when disposed.
 - Late frames are dropped rather than queued.
 - The watchdog re-locates Explorer at most every five seconds, and only sends
   the wallpaper-layer request when the host is actually missing.
-- Approximate working set with a 1080p H.264 reel: **250–320 MB**, including
-  the .NET runtime and LibVLC. Idle/paused use is lower.
+- Approximate working set with a 1080p H.264 reel: **300–400 MB**, including
+  the .NET runtime and LibVLC. CPU use drops when the reel is paused by the
+  eco policy; decoded buffers stay allocated while a reel is loaded.
 
 ## Limitations
 
