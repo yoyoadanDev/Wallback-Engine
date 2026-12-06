@@ -8,7 +8,7 @@ graphite-and-brass sketchbook: no chrome, no bright panels, no noise.
 ![Wallback Engine](assets/wallback-256.png)
 
 ## Screenshots 
-https://i.postimg.cc/8kXpKcWG/Wallback-Engine-Dark-Gold-UI.png
+![Preview](./screenshot2.png)
 
 ## What it does
 
