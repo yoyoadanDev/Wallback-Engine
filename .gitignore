@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+dist/
+
+# IDE
+.vs/
+*.user
+*.suo
+*.DotSettings.user
+
+# Local test media and logs
+tools/smoke/sample.mp4
+tools/smoke/*.log
+*.log
+
+# OS clutter
+Thumbs.db
+desktop.ini
